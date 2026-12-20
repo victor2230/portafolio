@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Teléfono, correo, WhatsApp, horario, mapa y formulario de Pijamas De Seda Nataly.">
+    <title>Contacto | Pijamas De Seda Nataly</title>
+
+    <link rel="icon" href="nataly-favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="nataly-styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&family=Raleway:wght@300..800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+    <header>
+        <div class="barra-superior" id="top-bar">
+            <a href="tel:+51987654321">
+                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                (+51) 987-654-321
+            </a>
+
+            <a href="mailto:pijamasdesedanataly@gmail.com?subject=Consulta%20desde%20la%20web">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                pijamasdesedanataly@gmail.com
+            </a>
+
+            <div class="redes">
+                <a href="https://www.facebook.com/share/19coNA6pZu/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+                <a href="https://www.instagram.com/pijamasdesedanataly" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                <a href="https://wa.me/51987654321?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20pijamas" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+            </div>
+        </div>
+
+        <div class="header-container">
+            <div class="nav-bar">
+                <div class="logo-ancho">
+                    <a href="nataly-index.html" title="Inicio">
+                        <img class="img-logo" src="nataly-logo3.jpg" alt="Logo Pijamas De Seda Nataly">
+                    </a>
+                </div>
+
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                    <span class="sr-only">Abrir menú</span>
+                </button>
+
+                <nav class="row-header" id="menu-principal" aria-label="Navegación principal">
+                    <a href="nataly-index.html">INICIO</a>
+                    <a href="nataly-nosotros.html">NOSOTROS</a>
+                    <a href="nataly-servicios.html">PRODUCTOS</a>
+                    <a href="nataly-galeria.html">GALERÍA</a>
+                    <a href="nataly-contacto.html" >CONTACTO</a>
+                    <a href="nataly-registrate.html" aria-current="page" >REGISTRATE</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="cabecera-pagina cabecera-contacto">
+            <div class="container">
+                <h1>Registrate <span class="resalte-principal">con Nosotros</span></h1>
+                <p>Registrate y enterate de todas las promociones</p>
+                <nav class="migas" aria-label="Ruta de navegación">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                    <a href="nataly-index.html">Inicio</a> / REGISTRATE
+                </nav>
+            </div>
+        </section>
+
+        <!-- Formulario único: consulta y registro de datos -->
+        <section id="contacto-form" class="seccion-formulario">
+            <div class="container">
+                <h2>Envíanos tu <span class="resalte-principal">consulta</span></h2>
+                <div class="contenedor-formulario">
+                    <form class="tabla-formulario" method="post">
+                        <div class="fila-form">
+                            <label for="dni-consulta">DNI</label>
+                            <input type="text" id="dni-consulta" name="dni" maxlength="8" pattern="[0-9]{8}" required>
+                        </div>
+
+                        <div class="fila-form">
+                            <label for="nombres-consulta">Nombres</label>
+                            <input type="text" id="nombres-consulta" name="nombres" maxlength="60" required>
+                        </div>
+
+                        <div class="fila-form">
+                            <label for="apellidos-consulta">Apellidos</label>
+                            <input type="text" id="apellidos-consulta" name="apellidos" maxlength="60" required>
+                        </div>
+
+                        <div class="fila-form">
+                            <label for="correo-consulta">Correo electrónico</label>
+                            <input type="email" id="correo-consulta" name="correo" maxlength="100" placeholder="nombre@correo.com" required>
+                        </div>
+
+                        <div class="fila-form">
+                            <label for="telefono-consulta">Teléfono / WhatsApp</label>
+                            <input type="tel" id="telefono-consulta" name="telefono" maxlength="15" pattern="[0-9+ ()-]{7,15}" placeholder="987 654 321" required>
+                        </div>
+
+                        <div class="fila-form">
+                            <label for="departamento-consulta">¿De dónde es? (Departamento)</label>
+                            <select id="departamento-consulta" name="departamento" required>
+                                <option value="">Seleccione su departamento</option>
+                                <option value="Amazonas">Amazonas</option>
+                                <option value="Ancash">Áncash</option>
+                                <option value="Apurimac">Apurímac</option>
+                                <option value="Arequipa">Arequipa</option>
+                                <option value="Ayacucho">Ayacucho</option>
+                                <option value="Cajamarca">Cajamarca</option>
+                                <option value="Callao">Callao</option>
+                                <option value="Cusco">Cusco</option>
+                                <option value="Huancavelica">Huancavelica</option>
+                                <option value="Huanuco">Huánuco</option>
+                                <option value="Ica">Ica</option>
+                                <option value="Junin">Junín</option>
+                                <option value="La Libertad">La Libertad</option>
+                                <option value="Lambayeque">Lambayeque</option>
+                                <option value="Lima">Lima</option>
+                                <option value="Loreto">Loreto</option>
+                                <option value="Madre de Dios">Madre de Dios</option>
+                                <option value="Moquegua">Moquegua</option>
+                                <option value="Pasco">Pasco</option>
+                                <option value="Piura">Piura</option>
+                                <option value="Puno">Puno</option>
+                                <option value="San Martin">San Martín</option>
+                                <option value="Tacna">Tacna</option>
+                                <option value="Tumbes">Tumbes</option>
+                                <option value="Ucayali">Ucayali</option>
+                            </select>
+                        </div>
+
+                        <div class="fila-form">
+                            <label for="asunto-consulta">Asunto</label>
+                            <input type="text" id="asunto-consulta" name="asunto" maxlength="100" placeholder="Ej. Consulta sobre tallas" required>
+                        </div>
+
+                        <div class="fila-form">
+                            <label for="mensaje-consulta">Mensaje</label>
+                            <textarea id="mensaje-consulta" name="mensaje" maxlength="500" rows="5" placeholder="Escribe tu consulta" required></textarea>
+                        </div>
+
+                        <div class="fila-form boton-centrado">
+                            <button type="submit">Enviar</button>
+                        </div>
+                    <p role="status" id="demo-status">Formulario de demostración. Los datos no se envían.</p></form><script>document.querySelector(".tabla-formulario").addEventListener("submit", function (event) { event.preventDefault(); document.getElementById("demo-status").textContent = "Validación completada. Los datos no se enviaron."; });</script>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="pie" class="padding-xs">
+        <div class="container">
+            <div class="footer-bar">
+                <div class="footer-derechos">
+                    <p>&copy; 2026 Pijamas De Seda Nataly. Todos los derechos reservados.</p>
+                </div>
+
+                <div class="footer-contacto">
+                    <a href="https://maps.app.goo.gl/ter2pJskT6Qh4rLr6" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                        <span>Jr. América 304, Int. 125</span>
+                    </a>
+                    <a href="tel:+51987654321">
+                        <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                        <span>(+51) 987-654-321</span>
+                    </a>
+                    <a href="mailto:pijamasdesedanataly@gmail.com?subject=Consulta%20desde%20la%20web">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        <span>pijamasdesedanataly@gmail.com</span>
+                    </a>
+                </div>
+
+                <div class="footer-redes">
+                    <a href="https://www.facebook.com/share/19coNA6pZu/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+                    <a href="https://www.instagram.com/pijamasdesedanataly" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                    <a href="https://wa.me/51987654321?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20pijamas" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#top-bar" class="boton-subir" aria-label="Volver arriba">
+        <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+    </a>
+
+    <script src="nataly-main.js" defer></script>
+</body>
+</html>

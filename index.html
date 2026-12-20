@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Victor Salcedo | Portafolio</title>
+<style>
+:root{color-scheme:light;background:#f6f3eb;color:#222824;font:16px/1.6 system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0}main,nav,footer{width:min(68rem,calc(100% - 2.5rem));margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.35rem 0;border-bottom:1px solid #d8d7cb}
+a{color:#234e3b;text-underline-offset:.22em}a:focus-visible{outline:3px solid #94743a;outline-offset:4px}
+.hero{padding:clamp(3rem,8vw,6rem) 0 3rem}.hero p{max-width:37rem;margin:.8rem 0 0;color:#49574d}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.1;font-weight:500;margin:0}
+h1{font-size:clamp(3rem,9vw,6.75rem);letter-spacing:-.055em}h2{font-size:2rem;margin-bottom:1rem}h3{font-size:clamp(1.8rem,4vw,2.5rem)}
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+article{border-radius:1.25rem;padding:clamp(1.25rem,4vw,2.25rem);background:#dce9d9;display:flex;flex-direction:column;align-items:start}
+article+article{background:#f0dcd4}.tech{font-size:.85rem;color:#49574d;margin-top:0}.actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:auto}
+.actions a{display:inline-block;border:1px solid #415f50;border-radius:.55rem;padding:.5rem .8rem;text-decoration:none;font-weight:650}
+.actions a:first-child{background:#234e3b;color:white}.actions a:hover{box-shadow:0 3px 0 #415f50}
+footer{padding:2rem 0;color:#49574d;font-size:.9rem}
+@media(max-width:650px){.projects{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){article{animation:appear .44s ease-out both}article+article{animation-delay:.09s}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}}
+</style>
+<nav aria-label="Navegación principal"><strong>Victor Salcedo</strong><a href="https://github.com/victor2230">GitHub</a></nav>
+<main>
+  <header class="hero">
+    <h1>Victor Salcedo</h1>
+    <p>Estudiante de Ingeniería de Sistemas en la UTP. Mis proyectos web exploran la gestión de pedidos y la organización de catálogos digitales.</p>
+  </header>
+  <section aria-labelledby="projects">
+    <h2 id="projects">Proyectos</h2>
+    <div class="projects">
+      <article>
+        <p class="tech">HTML, CSS y JavaScript</p>
+        <h3>Pedido Claro</h3>
+        <p>Panel web para registrar pedidos, buscarlos por cliente o producto, actualizar su estado y consultar el total de ventas entregadas.</p>
+        <div class="actions"><a href="https://victor2230.github.io/pedido-claro/">Ver demo</a><a href="https://github.com/victor2230/pedido-claro">Ver código</a></div>
+      </article>
+      <article>
+        <p class="tech">Desarrollo web</p>
+        <h3>Pijamas de Seda Nataly</h3>
+        <p>Proyecto web para presentar la marca y ayudar a los clientes a explorar su catálogo de pijamas de seda.</p>
+        <div class="actions"><a href="nataly-index.html">Ver demo</a></div>
+      </article>
+    </div>
+  </section>
+</main>
+<footer>Portafolio de proyectos · Lima, Perú</footer>
+</html>
+
